@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros</title>
+    <Style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 10px;
+}
+
+.card p {
+  margin: 0 10px 15px;
+  color: #555;
+}
+
+.botao {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 20px;
+}
+
+h3 {
+  text-align: center;
+  color: #555;
+}
+
+
+
+    </Style>
+</head>
+<body>
+    <h1>Galeria De Carros</h1>
+    <h3>Top 4 Modelos Carros 2026</h3>
+    <a href=" https://autoesporte.globo.com/setor-automotivo/mercado-automotivo/noticia/2026/04/50-carros-mais-vendidos-brasil-marco-2026.ghtml" class="botao">Ver Mais Sobre Automoveis</a>
+
+    <div class="galeria">
+
+        <div class="card">
+          <img src="Corolla KZ (1).jpg" alt="Corolla 2026">
+          <h3>Corolla LT 2026</h3>
+          <p>Conforto e confiabilidade
+            Equilíbrio perfeito
+            Feito para durar.</p>
+        </div>
+      
+        <div class="card">
+          <img src="baixados (10).jpg" alt="Carro forte">
+          <h3>BYD  2026</h3>
+          <p>BYD Elétrico 2026
+            Tecnologia avançada e eficiente
+            Até ~570 km de autonomia
+            Carregamento rápido e prático
+            Baixo custo de manutenção
+            Direção silenciosa e moderna.</p>
+        </div>
+      
+        <div class="card">
+          <img src="baixados (9).jpg" alt="Carro bom">
+          <h3>Onex 2026</h3>
+          <p>Econômico e eficiente
+            Ideal para o dia a dia
+            Compacto e inteligent.</p>
+        </div>
+      
+        <div class="card">
+          <img src="Sua vitória, Só importa para voce_.jpg" alt="Civic">
+          <h3>Civic 2026</h3>
+          <p>Estilo com desempenho
+            Esportivo na medida
+            Elegância dinâmica.</p>
+        </div>
+      
+      </div>
+
+      </div>
+</body>
+</html>
